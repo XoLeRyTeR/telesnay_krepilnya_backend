@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+aiosqlite
+python-dotenv
+bcrypt
+PyJWT
+httpx
+pytest
+pytest-asyncio
+
